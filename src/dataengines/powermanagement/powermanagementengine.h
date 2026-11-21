@@ -18,7 +18,7 @@
 
 class SessionManagement;
 
-using InhibitionInfo = QPair<QString, QString>;
+using InhibitionInfo = QStringList;
 
 /**
  * This class provides runtime information about the battery and AC status
