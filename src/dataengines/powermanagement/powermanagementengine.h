@@ -14,11 +14,11 @@
 
 #include <QDBusConnection>
 #include <QHash>
-#include <QPair>
+#include <utility>
 
 class SessionManagement;
 
-using InhibitionInfo = QPair<QString, QString>;
+using InhibitionInfo = std::pair<QString, QString>;
 
 /**
  * This class provides runtime information about the battery and AC status
@@ -81,7 +81,7 @@ private:
     QStringList m_sources;
 
     QHash<QString, QString> m_batterySources; // <udi, Battery0>
-    QHash<QString, QPair<QString, QString>> m_applicationInfo; // <appname, <pretty name, icon>>
+    QHash<QString, std::pair<QString, QString>> m_applicationInfo; // <appname, <pretty name, icon>>
 
     SessionManagement *m_session;
 };

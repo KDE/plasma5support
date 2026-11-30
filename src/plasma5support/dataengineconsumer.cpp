@@ -25,7 +25,7 @@ void DataEngineConsumerPrivate::slotJobFinished(Plasma5Support::ServiceJob *job)
     // qCDebug(LOG_PLASMA) << "engine ready!";
     QString engineName = job->parameters().value(QStringLiteral("EngineName")).toString();
     QString location = job->destination();
-    QPair<QString, QString> pair(location, engineName);
+    std::pair<QString, QString> pair(location, engineName);
     // qCDebug(LOG_PLASMA) << "pair = " << pair;
 #endif
 }

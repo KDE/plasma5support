@@ -214,7 +214,7 @@ void TimeSource::addMoonPositionData(const QDateTime &dt)
 void TimeSource::addDailyMoonPositionData(const QDateTime &dt)
 {
     Moon *m = moon();
-    QList<QPair<QDateTime, QDateTime>> times = m->timesForAngles(QList<double>() << -0.833, dt, m_offset);
+    QList<std::pair<QDateTime, QDateTime>> times = m->timesForAngles(QList<double>() << -0.833, dt, m_offset);
     setData(QStringLiteral("Moonrise"), times[0].first);
     setData(QStringLiteral("Moonset"), times[0].second);
     m->calcForDateTime(QDateTime(dt.date(), QTime(12, 0)), m_offset);
@@ -233,7 +233,7 @@ void TimeSource::addSolarPositionData(const QDateTime &dt)
 void TimeSource::addDailySolarPositionData(const QDateTime &dt)
 {
     Sun *s = sun();
-    QList<QPair<QDateTime, QDateTime>> times = s->timesForAngles(QList<double>() << -0.833 << -6.0 << -12.0 << -18.0, dt, m_offset);
+    QList<std::pair<QDateTime, QDateTime>> times = s->timesForAngles(QList<double>() << -0.833 << -6.0 << -12.0 << -18.0, dt, m_offset);
 
     setData(QStringLiteral("Sunrise"), times[0].first);
     setData(QStringLiteral("Sunset"), times[0].second);

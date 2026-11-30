@@ -7,8 +7,8 @@
 #pragma once
 
 #include <QDateTime>
-#include <QPair>
 #include <QPointF>
+#include <utility>
 
 /*
  *   Mathematics, ideas, public domain code used for these classes from:
@@ -60,7 +60,7 @@ public:
     void setPosition(double latitude, double longitude);
 
     virtual void calcForDateTime(const QDateTime &local, int offset);
-    QList<QPair<QDateTime, QDateTime>> timesForAngles(const QList<double> &angles, const QDateTime &dt, int offset);
+    QList<std::pair<QDateTime, QDateTime>> timesForAngles(const QList<double> &angles, const QDateTime &dt, int offset);
 
 protected:
     void calc();
@@ -84,7 +84,7 @@ protected:
     inline double atan2d(double y, double x);
     void toRectangular(double lo, double la, double r, double *x, double *y, double *z);
     void toSpherical(double x, double y, double z, double *lo, double *la, double *r);
-    QPair<double, double> zeroPoints(QPointF p1, QPointF p2, QPointF p3);
+    std::pair<double, double> zeroPoints(QPointF p1, QPointF p2, QPointF p3);
 
     double N;
     double i;

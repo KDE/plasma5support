@@ -9,8 +9,8 @@
 #include <QList>
 #include <QMap>
 #include <QObject>
-#include <QPair>
 #include <QString>
+#include <utility>
 
 #include <solid/device.h>
 #include <solid/deviceinterface.h>

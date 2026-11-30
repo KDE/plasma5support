@@ -87,6 +87,11 @@ include_directories(${CMAKE_CURRENT_BINARY_DIR})
 ################# list the subdirectories #################
 
 add_definitions(-DTRANSLATION_DOMAIN=\"libplasma5support\")
+
+if(KF6_VERSION VERSION_GREATER_EQUAL "6.33.0")
+    add_definitions(-DQT_NO_QPAIR)
+endif()
+
 if (IS_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}/po")
     ki18n_install(po)
 endif()

@@ -239,7 +239,7 @@ void SolarSystemObject::toSpherical(double x, double y, double z, double *lo, do
     *lo = rev(atan2d(y, x));
 }
 
-QPair<double, double> SolarSystemObject::zeroPoints(QPointF p1, QPointF p2, QPointF p3)
+std::pair<double, double> SolarSystemObject::zeroPoints(QPointF p1, QPointF p2, QPointF p3)
 {
     double a = ((p2.y() - p1.y()) * (p1.x() - p3.x()) + (p3.y() - p1.y()) * (p2.x() - p1.x()))
         / ((p1.x() - p3.x()) * (p2.x() * p2.x() - p1.x() * p1.x()) + (p2.x() - p1.x()) * (p3.x() * p3.x() - p1.x() * p1.x()));
@@ -252,10 +252,10 @@ QPair<double, double> SolarSystemObject::zeroPoints(QPointF p1, QPointF p2, QPoi
         z1 = (-b + sqrt(discriminant)) / (2 * a);
         z2 = (-b - sqrt(discriminant)) / (2 * a);
     }
-    return QPair<double, double>(z1, z2);
+    return std::pair<double, double>(z1, z2);
 }
 
-QList<QPair<QDateTime, QDateTime>> SolarSystemObject::timesForAngles(const QList<double> &angles, const QDateTime &dt, int offset)
+QList<std::pair<QDateTime, QDateTime>> SolarSystemObject::timesForAngles(const QList<double> &angles, const QDateTime &dt, int offset)
 {
     QList<double> altitudes;
     QDate d = dt.date();
@@ -265,14 +265,14 @@ QList<QPair<QDateTime, QDateTime>> SolarSystemObject::timesForAngles(const QList
         altitudes.append(altitude());
         local = local.addSecs(60 * 60);
     }
-    QList<QPair<QDateTime, QDateTime>> result;
+    QList<std::pair<QDateTime, QDateTime>> result;
     QTime rise, set;
     for (double angle : angles) {
         for (int j = 3; j <= 25; j += 2) {
             QPointF p1((j - 2) * 60 * 60, altitudes[j - 2] - angle);
             QPointF p2((j - 1) * 60 * 60, altitudes[j - 1] - angle);
             QPointF p3(j * 60 * 60, altitudes[j] - angle);
-            QPair<double, double> z = zeroPoints(p1, p2, p3);
+            std::pair<double, double> z = zeroPoints(p1, p2, p3);
             if (z.first > p1.x() && z.first < p3.x()) {
                 if (p1.y() < 0.0) {
                     rise = QTime(0, 0).addSecs(z.first);
@@ -288,7 +288,7 @@ QList<QPair<QDateTime, QDateTime>> SolarSystemObject::timesForAngles(const QList
                 }
             }
         }
-        result.append(QPair<QDateTime, QDateTime>(QDateTime(d, rise), QDateTime(d, set)));
+        result.append(std::pair<QDateTime, QDateTime>(QDateTime(d, rise), QDateTime(d, set)));
     }
     return result;
 }

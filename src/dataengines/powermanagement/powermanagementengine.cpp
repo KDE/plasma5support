@@ -723,7 +723,7 @@ void PowermanagementEngine::populateApplicationData(const QString &name, QString
             *prettyName = service->name(); // cannot be null
             *icon = service->icon();
 
-            m_applicationInfo.insert(name, qMakePair(*prettyName, *icon));
+            m_applicationInfo.insert(name, std::make_pair(*prettyName, *icon));
         } else {
             *prettyName = name;
             *icon = name.section(QLatin1Char('/'), -1).toLower();
