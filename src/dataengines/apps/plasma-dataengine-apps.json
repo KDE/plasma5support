@@ -46,6 +46,7 @@
                 "Name[tr]": "Chani",
                 "Name[ug]": "Chani",
                 "Name[uk]": "Chani",
+                "Name[uz]": "Chani",
                 "Name[zh_CN]": "Chani",
                 "Name[zh_TW]": "Chani"
             }
@@ -92,6 +93,7 @@
         "Description[tr]": "Uygulama menüsündeki uygulamalar hakkında bilgi ve uygulamaların başlatılması",
         "Description[ug]": "پىروگرامما تىزىملىكىدىكى ھەممە پىروگراممىنىڭ ئۇچۇرىنى كۆرسىتىدۇ ياكى ئىجرا قىلىدۇ.",
         "Description[uk]": "Відомості і запуск всіх програма з меню програм.",
+        "Description[uz]": "Ilova menyusidagi barça ilovalar haqida maʼlumot va ularni işga tuşiriş.",
         "Description[zh_CN]": "显示应用菜单中的所有应用程序的信息和启动它们。",
         "Description[zh_TW]": "查看應用程式選單中所有應用程式的資訊，或是啟動它們。",
         "EnabledByDefault": true,
@@ -141,6 +143,7 @@
         "Name[tr]": "Uygulama Bilgisi",
         "Name[ug]": "پىروگرامما ئۇچۇرى",
         "Name[uk]": "Відомості щодо програм",
+        "Name[uz]": "Ilova maʼlumotlari",
         "Name[zh_CN]": "应用程序信息",
         "Name[zh_TW]": "應用程式資訊",
         "Website": "https://www.kde.org/plasma-desktop"

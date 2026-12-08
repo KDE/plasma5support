@@ -49,6 +49,7 @@
         "Description[tr]": "Dosyalar ve dizinler hakkında bilgi.",
         "Description[ug]": "ھۆججەت ۋە مۇندەرىجە ھەققىدە ئۇچۇر.",
         "Description[uk]": "Інформація про файли і каталоги.",
+        "Description[uz]": "Fayllar va jildlar haqidagi maʼlumotlar.",
         "Description[zh_CN]": "关于文件和目录的信息。",
         "Description[zh_TW]": "關於檔案與目錄的資訊。",
         "Icon": "system-file-manager",
@@ -97,6 +98,7 @@
         "Name[tr]": "Dosyalar ve Dizinler",
         "Name[ug]": "ھۆججەت ۋە مۇندەرىجە",
         "Name[uk]": "Файли і каталоги",
+        "Name[uz]": "Fayllar va jildlar",
         "Name[zh_CN]": "文件和目录",
         "Name[zh_TW]": "檔案與目錄",
         "Website": "https://kde.org/plasma-desktop"

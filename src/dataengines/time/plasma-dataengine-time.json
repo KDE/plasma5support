@@ -47,6 +47,7 @@
                 "Name[tr]": "Aaron Seigo",
                 "Name[ug]": "Aaron Seigo",
                 "Name[uk]": "Aaron Seigo",
+                "Name[uz]": "Aaron Seigo",
                 "Name[zh_CN]": "Aaron Seigo",
                 "Name[zh_TW]": "Aaron Seigo"
             }
@@ -90,6 +91,7 @@
         "Description[tr]": "Zaman dilimine göre tarih ve zaman",
         "Description[ug]": "ۋاقىت رايونىغا ئاساسلانغان چېسلا ۋە ۋاقىت",
         "Description[uk]": "Дата і час за часовими поясами",
+        "Description[uz]": "Vaqt mintaqasi böyiça sana va vaqt",
         "Description[zh_CN]": "根据时区提供日期和时间",
         "Description[zh_TW]": "各時區的日期和時間",
         "EnabledByDefault": true,
@@ -135,6 +137,7 @@
         "Name[tr]": "Tarih ve Zaman",
         "Name[ug]": "چېسلا ۋە ۋاقىت",
         "Name[uk]": "Дата і час",
+        "Name[uz]": "Sana va vaqt",
         "Name[zh_CN]": "日期和时间",
         "Name[zh_TW]": "日期與時間",
         "Website": "https://www.kde.org/plasma-desktop"

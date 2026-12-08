@@ -46,6 +46,7 @@
                 "Name[tr]": "Chani Armitage",
                 "Name[ug]": "Chani Armitage",
                 "Name[uk]": "Chani Armitage",
+                "Name[uz]": "Chani Armitage",
                 "Name[zh_CN]": "Chani Armitage",
                 "Name[zh_TW]": "Chani Armitage"
             }
@@ -93,6 +94,7 @@
         "Description[tr]": "Plasma Etkinlikler hakkında bilgi",
         "Description[ug]": "Plasma پائالىيىتىدىكى ئۇچۇر",
         "Description[uk]": "Інформація про простори дій Плазми",
+        "Description[uz]": "Plasma faoliyatlari haqida maʼlumot",
         "Description[zh_CN]": "关于 Plasma 活动的信息",
         "Description[zh_TW]": "Plasma 活動的資訊",
         "EnabledByDefault": true,
@@ -142,6 +144,7 @@
         "Name[tr]": "Etkinlikler İşletkesi",
         "Name[ug]": "پائالىيەت موتورى",
         "Name[uk]": "Рушій просторів дій",
+        "Name[uz]": "Faoliyatlar mexanizmi",
         "Name[zh_CN]": "活动引擎",
         "Name[zh_TW]": "活動引擎",
         "Website": "https://www.kde.org/plasma-desktop"

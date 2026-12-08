@@ -49,6 +49,7 @@
         "Description[tr]": "Web sitelerinin simgelerini almak için veri işletkesi",
         "Description[ug]": "تور بېكەت سىنبەلگىسىگە ئېرىشىدىغان سانلىق مەلۇمات موتورى",
         "Description[uk]": "Рушій даних для отримання піктограм для вебсайтів",
+        "Description[uz]": "Veb-saytlar piktogrammalarini (favicon) oliş mexanizmi",
         "Description[zh_CN]": "用于获取网站图标的数据引擎",
         "Description[zh_TW]": "取得網站圖示用的資料引擎",
         "Icon": "view-web-browser-dom-tree",
@@ -94,6 +95,7 @@
         "Name[tr]": "Site Simgeleri",
         "Name[ug]": "تور بېكەت سىنبەلگە",
         "Name[uk]": "Піктограми «Вибраного»",
+        "Name[uz]": "Veb-sayt belgilari (Favicon)",
         "Name[zh_CN]": "网站图标",
         "Name[zh_TW]": "網站圖示",
         "Website": "https://kde.org/plasma-desktop"

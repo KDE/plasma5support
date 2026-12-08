@@ -38,6 +38,7 @@
         "Description[tr]": "BBC tarafından sağlanan XML biçiminde veri",
         "Description[ug]": "ئەنگلىيە رادىيو شىركىتى يەنى BBC تەمىنلىگەن XML سانلىق مەلۇمات",
         "Description[uk]": "Дані XML від BBC",
+        "Description[uz]": "British Broadcasting Corporation-dan XML maʼlumotlari",
         "Description[zh_CN]": "BBC 提供的 XML 数据",
         "Description[zh_TW]": "來自英國廣播公司 (BBC) 的 XML 資料",
         "Icon": "noneyet",
@@ -79,6 +80,7 @@
         "Name[tr]": "BBC Hava Durumu",
         "Name[ug]": "BBC ھاۋا رايى",
         "Name[uk]": "Погода BBC",
+        "Name[uz]": "BBC Weather",
         "Name[zh_CN]": "BBC Weather",
         "Name[zh_TW]": "BBC 天氣"
     },

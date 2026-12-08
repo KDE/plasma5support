@@ -47,6 +47,7 @@
                 "Name[tr]": "Aaron Seigo",
                 "Name[ug]": "Aaron Seigo",
                 "Name[uk]": "Aaron Seigo",
+                "Name[uz]": "Aaron Seigo",
                 "Name[zh_CN]": "Aaron Seigo",
                 "Name[zh_TW]": "Aaron Seigo"
             }
@@ -95,6 +96,7 @@
         "Description[tr]": "Klavye niteleyicisi ve fare düğmeleri durumları",
         "Description[ug]": "ھەرپتاختا بىرىكمە كۇنۇپكىسى ۋە چاشقىنەك توپچە ھالىتى",
         "Description[uk]": "Стан модифікаторів клавіатури і кнопок миші",
+        "Description[uz]": "Klaviatura modifikatorlari va siçqonça tugmalari holati",
         "Description[zh_CN]": "显示键盘修饰健和鼠标按键状态",
         "Description[zh_TW]": "鍵盤組合鍵與滑鼠按鍵狀態",
         "EnabledByDefault": true,
@@ -145,6 +147,7 @@
         "Name[tr]": "Klavye ve Fare Durumu",
         "Name[ug]": "ھەرپتاختا ۋە چاشقىنەك ھالىتى",
         "Name[uk]": "Стан клавіатури і миші",
+        "Name[uz]": "Klaviatura va siçqonça holati",
         "Name[zh_CN]": "键盘和鼠标状态",
         "Name[zh_TW]": "鍵盤與滑鼠狀態",
         "Website": "https://www.kde.org/plasma-desktop"

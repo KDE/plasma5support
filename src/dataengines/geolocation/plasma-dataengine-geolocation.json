@@ -46,6 +46,7 @@
                 "Name[tr]": "Petri Damstén",
                 "Name[ug]": "Petri Damstén",
                 "Name[uk]": "Petri Damstén",
+                "Name[uz]": "Petri Damstén",
                 "Name[zh_CN]": "Petri Damstén",
                 "Name[zh_TW]": "Petri Damstén"
             }
@@ -93,6 +94,7 @@
         "Description[tr]": "Coğrafî konum verisi işletkesi",
         "Description[ug]": "جۇغراپىيەلىك ئورۇن سانلىق مەلۇمات موتورى",
         "Description[uk]": "Рушій даних геопозиціювання",
+        "Description[uz]": "Geolokatsiya maʼlumotlari mexanizmi",
         "Description[zh_CN]": "地理位置数据引擎",
         "Description[zh_TW]": "地理位置資料引擎",
         "Icon": "applications-internet",
@@ -138,6 +140,7 @@
         "Name[tr]": "Coğrafî Konum",
         "Name[ug]": "جۇغراپىيەلىك ئورۇن",
         "Name[uk]": "Геопозиціювання",
+        "Name[uz]": "Geolokatsiya",
         "Name[zh_CN]": "地理位置",
         "Name[zh_TW]": "地理位置",
         "Website": "https://kde.org/plasma-desktop"

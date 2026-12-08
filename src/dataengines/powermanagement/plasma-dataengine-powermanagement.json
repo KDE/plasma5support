@@ -49,6 +49,7 @@
         "Description[tr]": "Pil, AC, uyku ve PowerDevil bilgisi",
         "Description[ug]": "توكدان، ئۆزگىرىشچان توك مەنبەسى، سىستېما ئۇخلات ۋە PowerDevil ئۇچۇرى.",
         "Description[uk]": "Акумулятор, мережеве живлення, відомості щодо присипляння і PowerDevil.",
+        "Description[uz]": "Batareya, tarmoq quvvati, uyqu rejimi va PowerDevil maʼlumotlari.",
         "Description[zh_CN]": "提供电池、交流适配器、系统睡眠及 PowerDevil 信息。",
         "Description[zh_TW]": "電池、市電電源、睡眠模式與 PowerDevil 資訊。",
         "Icon": "preferences-system-power-management",
@@ -96,6 +97,7 @@
         "Name[tr]": "Güç Yönetimi",
         "Name[ug]": "توك مەنبە باشقۇرۇش",
         "Name[uk]": "Керування живленням",
+        "Name[uz]": "Quvvat boşqaruvi",
         "Name[zh_CN]": "电源管理",
         "Name[zh_TW]": "電源管理",
         "Website": "https://kde.org/plasma-desktop"

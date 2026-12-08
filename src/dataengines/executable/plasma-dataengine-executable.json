@@ -14,6 +14,7 @@
         "Description[ca]": "Motor de dades d'execució d'ordres",
         "Description[cs]": "Spustit rozhraní pro spouštění programů",
         "Description[de]": "Ausführbares Datenmodul ausführen",
+        "Description[el]": "Μηχανή δεδομένων για την εκτέλεση εντολών",
         "Description[es]": "Lanzar el ejecutable del motor de datos",
         "Description[eu]": "Exekutatu datu-motor exekutagarria",
         "Description[fi]": "Tietomoottori ohjelmien suorittamiseksi",
@@ -44,6 +45,7 @@
         "Description[tr]": "Yürütülebilir veri işletkesi çalıştırın",
         "Description[ug]": "ئىجراچان سانلىق مەلۇمات موتورىنى ئىجرا قىلىدۇ",
         "Description[uk]": "Виконати програму рушія даних",
+        "Description[uz]": "Bajariluvçi fayllarni işga tuşiriş maʼlumotlar mexanizmi",
         "Description[zh_CN]": "运行可执行程序数据引擎",
         "Description[zh_TW]": "執行可執行檔的資料引擎",
         "Icon": "application-x-executable-script",
@@ -87,6 +89,7 @@
         "Name[tr]": "Komutlar Çalıştır",
         "Name[ug]": "بۇيرۇقلارنى ئىجرا قىل",
         "Name[uk]": "Виконання команд",
+        "Name[uz]": "Buyruqlarni bajariş",
         "Name[zh_CN]": "运行命令",
         "Name[zh_TW]": "執行指令",
         "Website": "https://kde.org/plasma-desktop"

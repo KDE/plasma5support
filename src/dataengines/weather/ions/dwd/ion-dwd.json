@@ -38,6 +38,7 @@
         "Description[tr]": "Alman Hava Durumu Hizmeti tarafından verilen hava durumu tahminleri",
         "Description[ug]": "گېرمانىيە ھاۋا رايى مۇلازىمىتى تەمىنلىگەن ھاۋا رايىدىن ئالدىن مەلۇماتى",
         "Description[uk]": "Прогноз погоди від Німецької служби погоди",
+        "Description[uz]": "Germaniya ob-havo xizmati tomonidan ob-havo maʼlumoti",
         "Description[zh_CN]": "German Weather Service 提供的天气预报",
         "Description[zh_TW]": "德國氣象局的氣象預報",
         "Icon": "noneyet",
@@ -79,6 +80,7 @@
         "Name[tr]": "Alman Hava Durumu Hizmeti",
         "Name[ug]": "گېرمانىيە ھاۋا رايى مۇلازىمىتى",
         "Name[uk]": "Німецька служба погоди",
+        "Name[uz]": "Germaniya ob-havo xizmati",
         "Name[zh_CN]": "German Weather Service",
         "Name[zh_TW]": "德國氣象局"
     },
