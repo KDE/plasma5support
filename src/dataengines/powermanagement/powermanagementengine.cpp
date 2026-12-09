@@ -65,7 +65,6 @@ PowermanagementEngine::PowermanagementEngine(QObject *parent)
     , m_sources(basicSourceNames())
 {
     qDBusRegisterMetaType<QList<InhibitionInfo>>();
-    qDBusRegisterMetaType<InhibitionInfo>();
     qDBusRegisterMetaType<QList<QVariant>>();
     qDBusRegisterMetaType<QList<QVariantMap>>();
     init();
@@ -676,10 +675,10 @@ void PowermanagementEngine::inhibitionsChanged(const QList<InhibitionInfo> &adde
     }
 
     for (auto it = added.constBegin(); it != added.constEnd(); ++it) {
-        const QString &name = (*it).first;
+        const QString name = (*it).value(0);
         QString prettyName;
         QString icon;
-        const QString &reason = (*it).second;
+        const QString reason = (*it).value(1);
 
         populateApplicationData(name, &prettyName, &icon);
 
