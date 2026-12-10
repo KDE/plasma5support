@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"POT-Creation-Date: 2026-12-09 20:08+0000\n"
 "PO-Revision-Date: 2021-07-02 19:20+0530\n"
 "Last-Translator: Raghavendra Kamath <raghu@raghukamath.com>\n"
 "Language-Team: kde-hindi\n"
@@ -17,13 +17,13 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n!=1);\n"
 "X-Generator: Lokalize 21.04.2\n"
 
-#: powermanagementengine.cpp:465
+#: powermanagementengine.cpp:464
 #, kde-format
 msgctxt "Placeholder is the battery number"
 msgid "Battery %1"
 msgstr "बैटरी %1"
 
-#: powermanagementengine.cpp:467
+#: powermanagementengine.cpp:466
 #, kde-format
 msgid "Battery"
 msgstr "बैटरी"
