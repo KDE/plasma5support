@@ -31,7 +31,7 @@ msgstr "Ierīci varat droši izņemt"
 #: ksolidnotify.cpp:150
 #, kde-format
 msgid "This device can now be safely removed."
-msgstr "Tagad  ierīci varat droši izņemt."
+msgstr "Tagad ierīci varat droši izņemt."
 
 #: ksolidnotify.cpp:157
 #, kde-format
@@ -83,7 +83,7 @@ msgstr "Neizdevās piemontēt ierīci."
 #, kde-format
 msgctxt "Remove is less technical for unmount"
 msgid "Could not remove this device."
-msgstr "Neizdevās noņemt ierīci"
+msgstr "Neizdevās noņemt ierīci."
 
 #: ksolidnotify.cpp:228
 #, kde-format

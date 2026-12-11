@@ -82,11 +82,11 @@ msgstr "Bloks"
 
 #: soliddeviceengine.cpp:140
 msgid "Major"
-msgstr "Galvenais"
+msgstr "Galvenais numurs"
 
 #: soliddeviceengine.cpp:141
 msgid "Minor"
-msgstr "Mazais"
+msgstr "Papildu numurs"
 
 #: soliddeviceengine.cpp:142
 msgid "Device"
@@ -139,7 +139,7 @@ msgstr "Cietais disks"
 
 #: soliddeviceengine.cpp:173
 msgid "Cdrom Drive"
-msgstr "CD-ROM dzinis"
+msgstr "CD-ROM diskdzinis"
 
 #: soliddeviceengine.cpp:173
 msgid "Floppy"
@@ -444,7 +444,7 @@ msgstr "Diska tips"
 
 #: soliddeviceengine.cpp:344
 msgid "Appendable"
-msgstr "Pievienojams"
+msgstr "Papildināms"
 
 #: soliddeviceengine.cpp:345
 msgid "Blank"
@@ -504,7 +504,7 @@ msgstr "Tastatūras baterija"
 
 #: soliddeviceengine.cpp:388
 msgid "Keyboard Mouse Battery"
-msgstr "Tastatūras peles baterija"
+msgstr "Tastatūras un peles baterija"
 
 #: soliddeviceengine.cpp:389
 msgid "Camera Battery"
@@ -544,7 +544,7 @@ msgstr "Skārienpaliktņa baterija"
 
 #: soliddeviceengine.cpp:395
 msgid "Not Charging"
-msgstr "Nelādē"
+msgstr "Nelādējas"
 
 #: soliddeviceengine.cpp:395
 msgid "Charging"
@@ -560,7 +560,7 @@ msgstr "Pilnībā uzlādēta"
 
 #: soliddeviceengine.cpp:398
 msgid "Plugged In"
-msgstr "Iesprausta"
+msgstr "Pievienota"
 
 #: soliddeviceengine.cpp:399
 msgid "Type"
@@ -584,7 +584,7 @@ msgstr "Tipa apraksts"
 
 #: soliddeviceengine.cpp:432
 msgid "Device Types"
-msgstr "Iekārtu tipi"
+msgstr "Ierīču tipi"
 
 #: soliddeviceengine.cpp:456 soliddeviceengine.cpp:555
 msgid "Size"

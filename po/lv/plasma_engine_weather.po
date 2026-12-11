@@ -57,13 +57,13 @@ msgstr "mākoņains ar krusu"
 #, kde-format
 msgctxt "weather condition"
 msgid "cloudy with heavy snow"
-msgstr "mākoņains ar stipru sniegu"
+msgstr "mākoņains ar stipru snigšanu"
 
 #: bbcukmet_i18n.dat:7
 #, kde-format
 msgctxt "weather condition"
 msgid "cloudy with light snow"
-msgstr "mākoņains ar nedaudz sniegu"
+msgstr "mākoņains ar vieglu snigšanu"
 
 #: bbcukmet_i18n.dat:8
 #, kde-format
@@ -583,7 +583,7 @@ msgstr "saulains"
 #, kde-format
 msgctxt "weather forecast"
 msgid "sunny intervals"
-msgstr "brīžiem skaidrosies"
+msgstr "brīžiem saulains"
 
 #: bbcukmet_i18n.dat:94
 #, kde-format
@@ -739,7 +739,7 @@ msgstr "Miglas vāli"
 #, kde-format
 msgctxt "weather condition"
 msgid "Freezing drizzle"
-msgstr "Piesalstoša smdzināšana"
+msgstr "Piesalstoša smidzināšana"
 
 #: envcan_i18n.dat:16
 #, kde-format
@@ -841,7 +841,7 @@ msgstr "Brīžiem stipra snigšana"
 #, kde-format
 msgctxt "weather condition"
 msgid "Thunderstorm"
-msgstr "pērkona negaiss"
+msgstr "Pērkona negaiss"
 
 #: envcan_i18n.dat:33
 #, kde-format
@@ -1069,13 +1069,13 @@ msgstr "Nesen bija negaiss ar krusu"
 #, kde-format
 msgctxt "weather condition"
 msgid "Recent Thunderstorm with Heavy Hail"
-msgstr "Nesens negaiss ar stipru krusu"
+msgstr "Nesen bija negaiss ar stipru krusu"
 
 #: envcan_i18n.dat:71
 #, kde-format
 msgctxt "weather condition"
 msgid "Recent Thunderstorm with Heavy Rain"
-msgstr "Nesens negaiss ar stipru lietu"
+msgstr "Nesen bija negaiss ar stipru lietu"
 
 #: envcan_i18n.dat:72
 #, kde-format
@@ -1159,7 +1159,7 @@ msgstr "Negaiss ar pārejošu vieglu lietu"
 #, kde-format
 msgctxt "weather condition"
 msgid "Thunderstorm with heavy rainshowers"
-msgstr "Nesen bija negaiss ar pārejošu stipru lietu"
+msgstr "Negaiss ar pārejošu stipru lietu"
 
 #: envcan_i18n.dat:86
 #, kde-format
@@ -1207,7 +1207,7 @@ msgstr "Reta ļoti viegla snigšana vai brīžiem lietus"
 #, kde-format
 msgctxt "weather forecast"
 msgid "A few flurries or thundershowers"
-msgstr "Reta ļoti viegla snigšana un negaisi ar lietu"
+msgstr "Reta ļoti viegla snigšana vai negaisi ar lietu"
 
 #: envcan_i18n.dat:94
 #, kde-format
@@ -1243,7 +1243,7 @@ msgstr "Dažreiz lietus vai negaisi ar lietu"
 #, kde-format
 msgctxt "weather forecast"
 msgid "A few showers or thunderstorms"
-msgstr "Dažreiz lietus un negaisi"
+msgstr "Dažreiz lietus vai negaisi"
 
 #: envcan_i18n.dat:100
 #, kde-format
@@ -1411,7 +1411,7 @@ msgstr "Iespējams viegls sniegs vai piesalstošs lietus"
 #, kde-format
 msgctxt "weather forecast"
 msgid "Chance of light snow or ice pellets"
-msgstr "Iespējama viegla snigšana ar ledus graudiem"
+msgstr "Iespējama viegla snigšana vai ledus graudi"
 
 #: envcan_i18n.dat:128
 #, kde-format
@@ -1453,7 +1453,7 @@ msgstr "Iespējams lietus vai smidzināšana"
 #, kde-format
 msgctxt "weather forecast"
 msgid "Chance of rain or freezing rain"
-msgstr "Iespējams lietus vai sasalstošs lietus"
+msgstr "Iespējams lietus vai piesalstošs lietus"
 
 #: envcan_i18n.dat:135
 #, kde-format
@@ -1465,7 +1465,7 @@ msgstr "Iespējams lietus vai snigšana"
 #, kde-format
 msgctxt "weather forecast"
 msgid "Chance of rain showers or flurries"
-msgstr "brīžiem iespējams lietus vai ļoti viegla snigšana"
+msgstr "Brīžiem iespējams lietus vai ļoti viegla snigšana"
 
 #: envcan_i18n.dat:137
 #, kde-format
@@ -1705,7 +1705,7 @@ msgstr "Ļoti viegla snigšana, brīžiem stipra"
 #, kde-format
 msgctxt "weather forecast"
 msgid "Flurries at times heavy or rain showers"
-msgstr "Ļoti viegla sniegšana, brīžiem stipra, vai brīžiem lietus"
+msgstr "Ļoti viegla snigšana, brīžiem stipra, vai brīžiem lietus"
 
 #: envcan_i18n.dat:177
 #, kde-format
@@ -1819,7 +1819,7 @@ msgstr "Veidojas ledus migla"
 #, kde-format
 msgctxt "weather forecast"
 msgid "Ice fog dissipating"
-msgstr "Ledus imgla izklīst"
+msgstr "Ledus migla izklīst"
 
 #: envcan_i18n.dat:196
 #, kde-format
@@ -1927,7 +1927,7 @@ msgstr "Viegla snigšana vai piesalstošs lietus"
 #, kde-format
 msgctxt "weather forecast"
 msgid "Light snow or ice pellets"
-msgstr "Viegla snigšana ar ledus graudiem"
+msgstr "Viegla snigšana vai ledus graudi"
 
 #: envcan_i18n.dat:214
 #, kde-format
@@ -1951,13 +1951,13 @@ msgstr "Viegla snigšana ar slapju sniegu vai lietus"
 #, kde-format
 msgctxt "weather forecast"
 msgid "Local snow squalls"
-msgstr "Vieglas sniega brāzmas"
+msgstr "Vietējas sniega brāzmas"
 
 #: envcan_i18n.dat:218
 #, kde-format
 msgctxt "weather forecast"
 msgid "Near blizzard"
-msgstr "Tuvumā putenis"
+msgstr "Tuvu putenim"
 
 #: envcan_i18n.dat:219
 #, kde-format
@@ -2089,7 +2089,7 @@ msgstr "Pārmaiņus ledus graudi vai sniegs"
 #, kde-format
 msgctxt "weather forecast"
 msgid "Periods of light snow"
-msgstr "Pārmaiņus neliels lietus"
+msgstr "Pārmaiņus viegla snigšana"
 
 #: envcan_i18n.dat:241
 #, kde-format
@@ -2137,7 +2137,7 @@ msgstr "Pārmaiņus viegla snigšana ar lietu"
 #, kde-format
 msgctxt "weather forecast"
 msgid "Periods of light snow or freezing drizzle"
-msgstr "Pārmaiņus viegla snigšana ar piesalstošu smidzināšanu"
+msgstr "Pārmaiņus viegla snigšana vai piesalstoša smidzināšana"
 
 #: envcan_i18n.dat:249
 #, kde-format
@@ -2239,7 +2239,7 @@ msgstr "Pārmaiņus snigšana un putenis"
 #, kde-format
 msgctxt "weather forecast"
 msgid "Periods of snow and blizzard and blowing snow"
-msgstr "Pārmaiņas snigšana, putenis un zemais putenis"
+msgstr "Pārmaiņus snigšana, putenis un zemais putenis"
 
 #: envcan_i18n.dat:266
 #, kde-format
@@ -2341,7 +2341,7 @@ msgstr "Lietus, brīžiem stiprs, ar snigšanu"
 #, kde-format
 msgctxt "weather forecast"
 msgid "Rain at times heavy or drizzle"
-msgstr "Lietus, brīžiem stiprs, ar smidzināšanu"
+msgstr "Lietus, brīžiem stiprs, vai smidzināšana"
 
 #: envcan_i18n.dat:283
 #, kde-format
@@ -2455,7 +2455,7 @@ msgstr "Brīžiem lietus vai smidzināšana"
 #, kde-format
 msgctxt "weather forecast"
 msgid "Showers or thundershowers"
-msgstr "Brīžiem lietus vai negaisi ar lietu ar lietu"
+msgstr "Brīžiem lietus vai negaisi ar lietu"
 
 #: envcan_i18n.dat:302
 #, kde-format
@@ -2533,7 +2533,7 @@ msgstr "Snigšana, brīžiem stipra, ar ledus graudiem"
 #, kde-format
 msgctxt "weather forecast"
 msgid "Snow at times heavy mixed with rain"
-msgstr "Snigšana, brīžiem stipra ar lietu"
+msgstr "Snigšana, brīžiem stipra, ar lietu"
 
 #: envcan_i18n.dat:315
 #, kde-format
@@ -2605,7 +2605,7 @@ msgstr "Snigšana vai lietus"
 #, kde-format
 msgctxt "weather forecast"
 msgid "Snow squalls"
-msgstr "Sniga brāzmas"
+msgstr "Sniega brāzmas"
 
 #: envcan_i18n.dat:327 noaa_i18n.dat:348
 #, kde-format
@@ -2623,7 +2623,7 @@ msgstr "Galvenokārt saulains"
 #, kde-format
 msgctxt "weather forecast"
 msgid "Sunny with cloudy periods"
-msgstr "Pārmaiņus saulains ar mākoņainu"
+msgstr "Saulains ar mākoņainiem brīžiem"
 
 #: envcan_i18n.dat:330 noaa_i18n.dat:274
 #, kde-format
@@ -2899,7 +2899,7 @@ msgstr "viegls lietus ar sniegu"
 #, kde-format
 msgctxt "weather condition"
 msgid "heavy rain snow"
-msgstr "stiprs lietus, snigšana"
+msgstr "stiprs lietus ar sniegu"
 
 #: ions/wetter.com/ion_wettercom.cpp:183
 #, kde-format
@@ -2987,7 +2987,7 @@ msgstr "Daži mākoņi"
 #, kde-format
 msgctxt "weather condition"
 msgid "A Few Clouds and Breezy"
-msgstr "Daži mākoņi un brāzmas"
+msgstr "Daži mākoņi un vējains laiks"
 
 #: noaa_i18n.dat:3
 #, kde-format
@@ -3035,31 +3035,31 @@ msgstr "Skaidrs un vējains laiks"
 #, kde-format
 msgctxt "weather condition"
 msgid "Clear with Haze"
-msgstr "Skaidrs ar miglu"
+msgstr "Skaidrs ar dūmaku"
 
 #: noaa_i18n.dat:14
 #, kde-format
 msgctxt "weather condition"
 msgid "Drizzle Fog"
-msgstr "Smidzinošs, migla"
+msgstr "Smidzināšana, migla"
 
 #: noaa_i18n.dat:15
 #, kde-format
 msgctxt "weather condition"
 msgid "Drizzle Fog/Mist"
-msgstr "Smidzinošs, migla"
+msgstr "Smidzināšana, migla"
 
 #: noaa_i18n.dat:16
 #, kde-format
 msgctxt "weather condition"
 msgid "Drizzle Ice Pellets"
-msgstr "Smidzinošs, ledus graudi"
+msgstr "Smidzināšana, ledus graudi"
 
 #: noaa_i18n.dat:17
 #, kde-format
 msgctxt "weather condition"
 msgid "Drizzle Snow"
-msgstr "Smidzinošs, snieg"
+msgstr "Smidzināšana, snigšana"
 
 #: noaa_i18n.dat:19
 #, kde-format
@@ -3191,7 +3191,7 @@ msgstr "Apkārtnē ir piltuvveida mākonis"
 #, kde-format
 msgctxt "weather condition"
 msgid "Hail Showers"
-msgstr "Krusas gāzes"
+msgstr "Brīžiem krusa"
 
 #: noaa_i18n.dat:47
 #, kde-format
@@ -3467,7 +3467,7 @@ msgstr "Stiprs negaiss, lietus, migla"
 #, kde-format
 msgctxt "weather condition"
 msgid "Heavy Thunderstorm Rain Hail"
-msgstr "Stiprs negaiss, lietus, migla"
+msgstr "Stiprs negaiss, lietus, krusa"
 
 #: noaa_i18n.dat:95
 #, kde-format
@@ -3575,7 +3575,7 @@ msgstr "Viegls piesalstošs lietus, lietus"
 #, kde-format
 msgctxt "weather condition"
 msgid "Light Freezing Rain Snow"
-msgstr "Viegls piesalstošs lietus"
+msgstr "Viegls piesalstošs lietus, snigšana"
 
 #: noaa_i18n.dat:118
 #, kde-format
@@ -3623,7 +3623,7 @@ msgstr "Viegls lietus, piesalstoša smidzināšana"
 #, kde-format
 msgctxt "weather condition"
 msgid "Light Rain Freezing Rain"
-msgstr "Viegls piesalstošs lietus, lietus"
+msgstr "Viegls lietus, piesalstošs lietus"
 
 #: noaa_i18n.dat:127
 #, kde-format
@@ -3923,7 +3923,7 @@ msgstr "Daļēji mākoņains ar dūmaku"
 #, kde-format
 msgctxt "weather condition"
 msgid "Patchy Freezing Fog"
-msgstr "Stipra piesalstoša migla"
+msgstr "Vietām piesalstoša migla"
 
 #: noaa_i18n.dat:180
 #, kde-format
@@ -4139,13 +4139,13 @@ msgstr "Snigšana ar sniegvilksni"
 #, kde-format
 msgctxt "weather condition"
 msgid "Snow Rain"
-msgstr "Snieg, lietus"
+msgstr "Snigšana, lietus"
 
 #: noaa_i18n.dat:220
 #, kde-format
 msgctxt "weather condition"
 msgid "Snow Showers"
-msgstr "Brīžiem ir sniegs"
+msgstr "Brīžiem sniegs"
 
 #: noaa_i18n.dat:221
 #, kde-format
@@ -4235,25 +4235,25 @@ msgstr "Negaiss, stiprs lietus, krusa"
 #, kde-format
 msgctxt "weather condition"
 msgid "Thunderstorm Heavy Rain Hail Fog"
-msgstr "Negaiss, stiprs lietus, migla"
+msgstr "Negaiss, stiprs lietus, krusa, migla"
 
 #: noaa_i18n.dat:237
 #, kde-format
 msgctxt "weather condition"
 msgid "Thunderstorm Heavy Rain Hail Fog/Mist"
-msgstr "negaiss, stiprs lietus, migla"
+msgstr "Negaiss, stiprs lietus, krusa, migla"
 
 #: noaa_i18n.dat:238
 #, kde-format
 msgctxt "weather condition"
 msgid "Thunderstorm Heavy Rain Hail Haze"
-msgstr "Negaiss, stiprs lietus, krusa, migla"
+msgstr "Negaiss, stiprs lietus, krusa, dūmaka"
 
 #: noaa_i18n.dat:239
 #, kde-format
 msgctxt "weather condition"
 msgid "Thunderstorm Heavy Rain Haze"
-msgstr "Negaiss, stiprs lietus, migla"
+msgstr "Negaiss, stiprs lietus, dūmaka"
 
 #: noaa_i18n.dat:240
 #, kde-format
@@ -4283,7 +4283,7 @@ msgstr "Migla, tuvumā negaiss"
 #, kde-format
 msgctxt "weather condition"
 msgid "Thunderstorm in Vicinity Hail"
-msgstr "Krusa, tuvumā neigass"
+msgstr "Krusa, tuvumā negaiss"
 
 #: noaa_i18n.dat:245
 #, kde-format
@@ -4427,7 +4427,7 @@ msgstr "Ūdensstabs"
 #, kde-format
 msgctxt "weather forecast"
 msgid "Freezing Spray"
-msgstr "Piesalstošs aerosols"
+msgstr "Piesalstošas šļakatas"
 
 #: noaa_i18n.dat:270
 #, kde-format
@@ -4475,7 +4475,7 @@ msgstr "Iespējams sniegs/slapjdraņķis"
 #, kde-format
 msgctxt "weather forecast"
 msgid "Snow/Sleet Likely"
-msgstr "Iespējams sniegs/slapjdraņķis"
+msgstr "Paredzams sniegs/slapjdraņķis"
 
 #: noaa_i18n.dat:279
 #, kde-format
@@ -4487,7 +4487,7 @@ msgstr "Sniegs/slapjdraņķis"
 #, kde-format
 msgctxt "weather forecast"
 msgid "Slight Chance Rain/Sleet"
-msgstr "Neliels lietus/slapjdraņķa iespējamība"
+msgstr "Neliela lietus/slapjdraņķa iespējamība"
 
 #: noaa_i18n.dat:281
 #, kde-format
@@ -4607,7 +4607,7 @@ msgstr "Iespējams lietus/sniegs"
 #, kde-format
 msgctxt "weather forecast"
 msgid "Rain/Snow Likely"
-msgstr "Iespējams lietus/sniegs"
+msgstr "Paredzams lietus/sniegs"
 
 #: noaa_i18n.dat:301
 #, kde-format
@@ -4631,7 +4631,7 @@ msgstr "Iespējams sniegs"
 #, kde-format
 msgctxt "weather forecast"
 msgid "Snow Likely"
-msgstr "Iespējams sniegs"
+msgstr "Paredzams sniegs"
 
 #: noaa_i18n.dat:306
 #, kde-format
@@ -4889,13 +4889,13 @@ msgstr "Gandrīz skaidrs"
 #, kde-format
 msgctxt "weahter forecast"
 msgid "Showers And Thunderstorms"
-msgstr "Brīžiem lietus vai pērkona negaisi"
+msgstr "Brīžiem lietus un pērkona negaisi"
 
 #: noaa_i18n.dat:359
 #, kde-format
 msgctxt "weather forecast"
 msgid "Slight Chance Showers And Thunderstorms"
-msgstr "Neliela negaisa iespējamība"
+msgstr "Neliela lietus un negaisa iespējamība"
 
 #: noaa_i18n.dat:360
 #, kde-format
@@ -4907,7 +4907,7 @@ msgstr "Brīžiem iespējams lietus un negaiss"
 #, kde-format
 msgctxt "weather forecast"
 msgid "Showers And Thunderstorms Likely"
-msgstr "Paredzams negaiss"
+msgstr "Paredzams lietus un negaiss"
 
 #~ msgid "UK"
 #~ msgstr "Apvienotā Karaliste"

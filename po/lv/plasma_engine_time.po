@@ -44,7 +44,7 @@ msgstr "Nobīde"
 
 #: timesource.cpp:100
 msgid "Timezone Abbreviation"
-msgstr "Laika zonas saīsinājums"
+msgstr "Laika joslas saīsinājums"
 
 #: timesource.cpp:131 timesource.cpp:150 timesource.cpp:171
 msgid "DateTime"
