@@ -45,6 +45,7 @@
                 "Name[tr]": "Plasma Takımı",
                 "Name[ug]": "Plasma قوشۇنى",
                 "Name[uk]": "Команда розробників Плазми",
+                "Name[uz]": "Plasma jamoasi",
                 "Name[zh_CN]": "The Plasma Team",
                 "Name[zh_TW]": "Plasma 團隊"
             }
@@ -90,6 +91,7 @@
         "Description[ta]": "எப்போதேனும் செருகி கழற்றக்கூடிய சாதனங்களை கவனிக்கும்.",
         "Description[tr]": "Takıp çıkarılabilir aygıtları görünüp kaybolduklarında izler.",
         "Description[uk]": "Стежить за з’єднанням і від’єднанням портативних пристроїв.",
+        "Description[uz]": "Tezkor ulanadigan qurilmalarning ulanişi va uzilişini kuzatib boradi.",
         "Description[zh_CN]": "跟踪可热插拔设备的连接与断开。",
         "Description[zh_TW]": "追蹤熱插拔裝置的出現與消失。",
         "Icon": "drive-removable-media-usb",
@@ -134,6 +136,7 @@
         "Name[ta]": "செருக‍க்கூடியவை குறித்த நிகழ்வுகள்",
         "Name[tr]": "Tak–Çıkar Olayları",
         "Name[uk]": "Події «гарячого» з'єднання",
+        "Name[uz]": "Qurilmalarni tezkor ulaş hodisalari",
         "Name[zh_CN]": "热插拔事件",
         "Name[zh_TW]": "熱插拔事件",
         "Website": "https://kde.org/plasma-desktop"

@@ -43,6 +43,7 @@
         "Description[ta]": "கட்டளைகளை இயக்கவிடும் சேவை",
         "Description[tr]": "Yürütülebilir veri işletkesi çalıştırın",
         "Description[uk]": "Виконати програму рушія даних",
+        "Description[uz]": "Bajariluvçi fayllarni işga tuşiriş maʼlumotlar mexanizmi",
         "Description[zh_CN]": "运行可执行程序数据引擎",
         "Description[zh_TW]": "執行可執行檔的資料引擎",
         "Icon": "application-x-executable-script",
@@ -84,6 +85,7 @@
         "Name[tr]": "Komutlar Çalıştır",
         "Name[ug]": "بۇيرۇقلارنى ئىجرا قىل",
         "Name[uk]": "Виконання команд",
+        "Name[uz]": "Buyruqlarni bajariş",
         "Name[zh_CN]": "运行命令",
         "Name[zh_TW]": "執行指令",
         "Website": "https://kde.org/plasma-desktop"
