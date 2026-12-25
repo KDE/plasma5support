@@ -44,7 +44,7 @@ ecm_setup_version(PROJECT
 add_definitions(-DQT_NO_FOREACH)
 ################# now find all used packages #################
 
-find_package(Qt6 ${QT_MIN_VERSION} REQUIRED NO_MODULE COMPONENTS Core Gui Quick Sql Qml Widgets Gui)
+find_package(Qt6 ${QT_MIN_VERSION} REQUIRED NO_MODULE COMPONENTS Core Gui Quick Sql Qml Widgets)
 
 find_package(KF6 ${KF6_MIN_VERSION} REQUIRED
     COMPONENTS
