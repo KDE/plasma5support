@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma5support package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma5support\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:54+0000\n"
-"PO-Revision-Date: 2024-02-02 20:55+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -57,16 +58,16 @@ msgstr "Ierīci nevarēja piemontēt, jo tā ir aizņemta."
 #: ksolidnotify.cpp:200
 #, kde-format
 msgid "One or more files on this device are open within an application."
-msgstr "Kāda programma ir atvērusi vienu vai vairākas datnes šajā ierīcē."
+msgstr "Kāda lietotne ir atvērusi vienu vai vairākas datnes šajā ierīcē."
 
 #: ksolidnotify.cpp:202
 #, kde-format
 msgid "One or more files on this device are opened in application \"%2\"."
 msgid_plural ""
 "One or more files on this device are opened in following applications: %2."
-msgstr[0] "Programmā „%2“ ir atvērta viena vai vairākas šīs ierīces datnes."
-msgstr[1] "Viena vai vairākas šīs ierīces datnes ir atvērtas programmās: %2."
-msgstr[2] "Viena vai vairākas šīs ierīces datnes ir atvērtas programmās: %2."
+msgstr[0] "Lietotnē „%2“ ir atvērta viena vai vairākas šīs ierīces datnes."
+msgstr[1] "Viena vai vairākas šīs ierīces datnes ir atvērtas lietotnēs: %2."
+msgstr[2] "Viena vai vairākas šīs ierīces datnes ir atvērtas lietotnēs: %2."
 
 #: ksolidnotify.cpp:205
 #, kde-format
