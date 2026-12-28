@@ -1165,7 +1165,7 @@ msgstr "Qum yoki çang böroni bilan momaqaldiroq"
 #, kde-format
 msgctxt "weather condition"
 msgid "Thunderstorm without Precipitation"
-msgstr "Yoğingalarçiliksiz momaqaldiroq"
+msgstr "Yoğingarçiliksiz momaqaldiroq"
 
 #: envcan_i18n.dat:88
 #, kde-format
@@ -1849,7 +1849,7 @@ msgstr "Muz donalari yoki qor"
 #, kde-format
 msgctxt "weather forecast"
 msgid "Increasing cloudiness"
-msgstr "Bulutlilikni ortişi"
+msgstr "Bulutlilikning ortişi"
 
 #: envcan_i18n.dat:202
 #, kde-format
@@ -2762,7 +2762,7 @@ msgstr "Manba: Deutscher Wetterdienst"
 #: ions/envcan/ion_envcan.cpp:1578 ions/noaa/ion_noaa.cpp:383
 #, kde-format
 msgid "N/A"
-msgstr "N/A"
+msgstr "Mavjud emas"
 
 #: ions/envcan/ion_envcan.cpp:1566
 #, kde-format
@@ -2785,7 +2785,7 @@ msgstr "tun"
 #, kde-format
 msgctxt "precipitation total, very little"
 msgid "Trace"
-msgstr "Kuzatiş (Trace)"
+msgstr "Juda oz"
 
 #: ions/envcan/ion_envcan.cpp:1625
 #, kde-format

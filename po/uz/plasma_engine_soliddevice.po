@@ -81,7 +81,7 @@ msgstr "Asosiy (Major)"
 
 #: soliddeviceengine.cpp:141
 msgid "Minor"
-msgstr "Qoşimça (Minor)"
+msgstr "Qöşimça (Minor)"
 
 #: soliddeviceengine.cpp:142
 msgid "Device"
