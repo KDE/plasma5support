@@ -1951,7 +1951,7 @@ msgstr "Baʼzi joylarda qorli şiddatli şamol"
 #, kde-format
 msgctxt "weather forecast"
 msgid "Near blizzard"
-msgstr "Qor böroni yaqinida"
+msgstr "Qor böroniga yaqin"
 
 #: envcan_i18n.dat:219
 #, kde-format
